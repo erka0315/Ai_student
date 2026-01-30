@@ -1,0 +1,1 @@
+export default function App(){ return <div>AI Learning Platform</div> }
